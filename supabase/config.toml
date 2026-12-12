@@ -1,0 +1,3 @@
+[functions.crystal-coach]
+verify_jwt = false
+entrypoint = "./functions/crystal-coach/index.ts"
